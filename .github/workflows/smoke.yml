@@ -1,0 +1,10 @@
+name: smoke
+on: [push, workflow_dispatch]
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    steps:
+      - name: first step
+        run: echo "step one" && sleep 10 && echo "step one done"
+      - name: second step
+        run: echo "step two ok"
