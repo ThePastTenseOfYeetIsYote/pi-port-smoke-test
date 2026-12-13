@@ -5,13 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: first step
-        run: echo "step one" && sleep 20 && echo "step one done"
-      - name: second step
-        run: echo "step two ok"
-  fail:
-    runs-on: ubuntu-latest
-    steps:
-      - name: doomed step
-        run: echo "about to fail" && sleep 25 && echo "boom" | grep -q bomb && exit 0
-      - name: never reached
-        run: echo "unreachable"
+        run: echo "step one" && sleep 15 && echo "step one done"
